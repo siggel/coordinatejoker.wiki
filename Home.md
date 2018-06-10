@@ -1,1 +1,1 @@
-Nothing here yet, see https://sites.google.com/site/coordinatejoker/about instead.
+See https://sites.google.com/site/coordinatejoker/about instead.
